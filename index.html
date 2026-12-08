@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Головна сторінка навчального лендінгу: новини, послуги, переваги." />
+    <title>Лабораторна 2 - Головна</title>
+    <link rel="icon" href="assets/images/favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти до основного контенту</a>
+
+    <header class="header">
+      <h1 class="header__title">Навчальний лендінг</h1>
+      <nav class="navigation" aria-label="Головна навігація">
+        <ul class="navigation__list">
+          <li class="navigation__item"><a class="navigation__link" href="index.html" aria-current="page">Головна</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="about.html">Про нас</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main" id="main">
+      <article class="article">
+        <h2 class="article__title">Відкрито набір на новий курс веб-розробки</h2>
+        <p class="article__text">Цього семестру стартує практичний курс з HTML, CSS та JavaScript для початківців.</p>
+        <figure class="media article__media media--framed">
+          <img
+            class="media__img"
+            src="assets/images/news.png"
+            alt="Логотип курсу веб-розробки"
+            width="640"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption class="media__caption">Зображення до новини: логотип курсу</figcaption>
+        </figure>
+      </article>
+
+      <section class="services" aria-labelledby="services-title">
+        <h3 class="services__title" id="services-title">Наші послуги</h3>
+        <table class="services__table">
+          <thead>
+            <tr class="services__row">
+              <th class="services__header" scope="col">Послуга</th>
+              <th class="services__header" scope="col">Тривалість</th>
+              <th class="services__header" scope="col">Вартість</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="services__row">
+              <td class="services__cell">Вступний курс HTML/CSS</td>
+              <td class="services__cell">4 тижні</td>
+              <td class="services__cell">Безкоштовно</td>
+            </tr>
+            <tr class="services__row">
+              <td class="services__cell">Поглиблений курс JavaScript</td>
+              <td class="services__cell">8 тижнів</td>
+              <td class="services__cell">1200 грн</td>
+            </tr>
+            <tr class="services__row">
+              <td class="services__cell">Індивідуальна консультація</td>
+              <td class="services__cell">1 година</td>
+              <td class="services__cell">300 грн</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <aside class="sidebar sidebar--links" aria-labelledby="links-title">
+      <h3 class="sidebar__title" id="links-title">Корисні посилання</h3>
+      <ul class="sidebar__list">
+        <li class="sidebar__item"><a class="sidebar__link" href="https://developer.mozilla.org/uk/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li class="sidebar__item"><a class="sidebar__link" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a></li>
+      </ul>
+    </aside>
+
+    <footer class="footer">
+      <p class="footer__text">Телефон: 123-456-7891 · Email: nikita@gmail.com</p>
+      <p class="footer__text">Група <span class="footer__group-name">6.1214-пі-1</span> · Студент: Колєснік Н.Є. · 2026</p>
+    </footer>
+  </body>
+</html>
